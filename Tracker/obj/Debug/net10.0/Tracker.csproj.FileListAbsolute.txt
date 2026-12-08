@@ -1,0 +1,15 @@
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\obj\Debug\net10.0\Tracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\obj\Debug\net10.0\Tracker.AssemblyInfoInputs.cache
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\obj\Debug\net10.0\Tracker.AssemblyInfo.cs
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\obj\Debug\net10.0\Tracker.csproj.CoreCompileInputs.cache
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\bin\Debug\net10.0\Tracker.exe
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\bin\Debug\net10.0\Tracker.deps.json
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\bin\Debug\net10.0\Tracker.runtimeconfig.json
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\bin\Debug\net10.0\Tracker.dll
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\bin\Debug\net10.0\Tracker.pdb
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\obj\Debug\net10.0\Tracker.dll
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\obj\Debug\net10.0\refint\Tracker.dll
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\obj\Debug\net10.0\Tracker.pdb
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\obj\Debug\net10.0\Tracker.genruntimeconfig.cache
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\obj\Debug\net10.0\ref\Tracker.dll
+C:\Users\Дмитрий\Documents\lab3_1-main\Tracker\obj\Debug\net10.0\Tracker.csproj.Up2Date
