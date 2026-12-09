@@ -55,7 +55,16 @@ class Program
 
                     case "GET":
                         string me = ip + ":" + p[1];
-                        reply = peers.ContainsKey(p[2]) ? string.Join(";", peers[p[2]].Where(x => x != me)) : "";
+                        
+                        var exists = peers.ContainsKey(p[2]);
+                        if (exists)
+                        {
+                            reply = string.Join(";", peers[p[2]].Where(x => x != me));
+                        } else
+                        {
+                            reply = "";
+                        }
+                        
                         Console.WriteLine($"? {me} asks {p[2]} -> {reply}");
                         break;
 
